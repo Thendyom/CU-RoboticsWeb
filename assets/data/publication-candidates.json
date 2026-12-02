@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-01T13:33:32.141Z",
+  "generatedAt": "2026-12-02T02:53:56.937Z",
   "status": "ok",
   "provider": "openalex",
   "notes": [
@@ -14,46 +14,22 @@
       "name": "Francesco Maurelli",
       "status": "ok",
       "openAlexAuthorId": "https://openalex.org/A5023480949",
-      "paperCount": 99
+      "paperCount": 96
     },
     {
       "id": "jakob-suchan",
       "name": "Jakob Suchan",
       "status": "ok",
       "openAlexAuthorId": "https://openalex.org/A5069718093",
-      "paperCount": 53
+      "paperCount": 50
     }
   ],
-  "previousCandidateCount": 97,
-  "preservedPublicationCount": 97,
-  "newPublicationCount": 5,
-  "knownPublicationCount": 89,
-  "duplicateCount": 6,
+  "previousCandidateCount": 102,
+  "preservedPublicationCount": 102,
+  "newPublicationCount": 4,
+  "knownPublicationCount": 94,
+  "duplicateCount": 2,
   "duplicates": [
-    {
-      "title": "Through Human Eye: Can a Robot Possess a Sense of Self?",
-      "researcherName": "Francesco Maurelli",
-      "duplicateOf": "Through Human Eye: Can a Robot Possess a Sense of Self?",
-      "reason": "duplicate-fresh-publication"
-    },
-    {
-      "title": "Selfhood-attribution in a social context: Further evidence for a Pars Pro Toto account",
-      "researcherName": "Francesco Maurelli",
-      "duplicateOf": "Selfhood-attribution in a social context: further evidence for a Pars-Pro-Toto account",
-      "reason": "duplicate-fresh-publication"
-    },
-    {
-      "title": "Answer Set Programming Energised! End-to-End Neurosymbolic Reasoning and Learning with ASP and Energy Based Models",
-      "researcherName": "Jakob Suchan",
-      "duplicateOf": "Answer Set Programming Energised! End-to-End Neurosymbolic Reasoning and Learning with ASP and Energy Based Models",
-      "reason": "duplicate-fresh-publication"
-    },
-    {
-      "title": "Driven by Commonsense",
-      "researcherName": "Jakob Suchan",
-      "duplicateOf": "Driven by Commonsense.",
-      "reason": "duplicate-fresh-publication"
-    },
     {
       "title": "Visual Explanation by High-Level Abduction: On Answer-Set Programming Driven Reasoning About Moving Objects",
       "researcherName": "Jakob Suchan",
@@ -67,358 +43,430 @@
       "reason": "duplicate-fresh-publication"
     }
   ],
-  "warningCount": 58,
+  "warningCount": 57,
   "warnings": [
     {
       "type": "missing-tags",
       "index": 0,
+      "title": "Corrigendum to “A Comprehensive Contamination Assessment Methodology for Lunar Regolith on Spacecraft”",
+      "researcherName": "Francesco Maurelli"
+    },
+    {
+      "type": "missing-tags",
+      "index": 1,
+      "title": "Cognitive Interpretation of Everyday Activities - Toward Perceptual Narrative Based Visuo-Spatial Scene Interpretation",
+      "researcherName": "Jakob Suchan"
+    },
+    {
+      "type": "missing-tags",
+      "index": 3,
+      "title": "RoboCupRescue 2006 - Robot League Team Bremen Rescue Walkers (Germany)",
+      "researcherName": "Jakob Suchan"
+    },
+    {
+      "type": "missing-venue",
+      "index": 3,
+      "title": "RoboCupRescue 2006 - Robot League Team Bremen Rescue Walkers (Germany)",
+      "researcherName": "Jakob Suchan"
+    },
+    {
+      "type": "missing-tags",
+      "index": 4,
       "title": "Anticipatory Commonsense with Moving Objects: An ASP-Based Framework for Predictive Reasoning with Interacting Trajectories",
       "researcherName": "Jakob Suchan"
     },
     {
       "type": "missing-tags",
-      "index": 1,
+      "index": 5,
       "title": "Reasonable Motion",
       "researcherName": "Jakob Suchan"
     },
     {
       "type": "missing-tags",
-      "index": 2,
+      "index": 6,
       "title": "LBA-CBF: Rapidly Adaptive Safety Filters via Parallel Dynamics Inference",
       "researcherName": "Francesco Maurelli"
     },
     {
       "type": "missing-tags",
-      "index": 3,
+      "index": 7,
       "title": "Too Easy, Too Hard, or Just Right? Investigating the Effects of Robot Speed and Task Difficulty on Mental Workload in Human-Robot Interaction",
       "researcherName": "Francesco Maurelli"
     },
     {
       "type": "missing-tags",
-      "index": 4,
+      "index": 8,
       "title": "ROTUNDE - A Smart Meeting Cinematography Initiative: Tools, Datasets, and Benchmarks for Cognitive Interpretation and Control",
       "researcherName": "Jakob Suchan"
     },
     {
       "type": "missing-tags",
-      "index": 5,
+      "index": 9,
       "title": "Power of connection: China’s new paradigm for open S&T cooperation via global networks of young scientists",
       "researcherName": "Francesco Maurelli"
     },
     {
       "type": "missing-tags",
-      "index": 6,
+      "index": 10,
       "title": "A Cognitively Motivated Multidimensional Framework for Evaluating Metaphor Explanations",
       "researcherName": "Jakob Suchan"
     },
     {
       "type": "missing-tags",
-      "index": 12,
+      "index": 16,
       "title": "Answer Set Programming Energised! End-to-End Neurosymbolic Reasoning and Learning with ASP and Energy Based Models",
       "researcherName": "Jakob Suchan"
     },
     {
       "type": "missing-tags",
-      "index": 13,
+      "index": 17,
       "title": "Explainable AI for Emergency Landing Decisions: A Comparative Study of Learning Classifier Systems and Neural Networks",
       "researcherName": "Jakob Suchan"
     },
     {
       "type": "missing-tags",
-      "index": 14,
+      "index": 18,
       "title": "Enhanced quality assessment of Cymbopogon citratus essential oil by integrating Raman spectroscopy with machine learning methods",
       "researcherName": "Francesco Maurelli"
     },
     {
       "type": "missing-tags",
-      "index": 15,
+      "index": 19,
       "title": "Reasonable Motion: A General ASP Foundation for Environment Constrained Movement Trajectory Computation",
       "researcherName": "Jakob Suchan"
     },
     {
       "type": "missing-tags",
-      "index": 17,
+      "index": 21,
       "title": "Visual Commonsense Driven Knowledge Refinements for Scene Graph Generation",
       "researcherName": "Jakob Suchan"
     },
     {
       "type": "missing-tags",
-      "index": 18,
-      "title": "Through Human Eye: Can a Robot Possess a Sense of Self?",
-      "researcherName": "Francesco Maurelli"
-    },
-    {
-      "type": "missing-venue",
-      "index": 18,
-      "title": "Through Human Eye: Can a Robot Possess a Sense of Self?",
-      "researcherName": "Francesco Maurelli"
-    },
-    {
-      "type": "missing-tags",
-      "index": 19,
-      "title": "Integrating machine learning and artificial intelligence in the management of Acinetobacter infections: a narrative review",
-      "researcherName": "Francesco Maurelli"
-    },
-    {
-      "type": "missing-tags",
-      "index": 21,
-      "title": "Attribution of Selfhood Based on Simple Behavioral Cues: Toward a Pars‐Pro‐Toto Account",
-      "researcherName": "Francesco Maurelli"
-    },
-    {
-      "type": "missing-tags",
       "index": 22,
-      "title": "When less is more: Single cues elicit higher ratings of selfhood-attribution than complex cues",
+      "title": "Through Human Eye: Can a Robot Possess a Sense of Self?",
       "researcherName": "Francesco Maurelli"
     },
     {
       "type": "missing-tags",
       "index": 23,
-      "title": "Towards a VLM-Based Foundation for Generalised Neurosymbolic Visual Commonsense",
-      "researcherName": "Jakob Suchan"
+      "title": "Integrating machine learning and artificial intelligence in the management of Acinetobacter infections: a narrative review",
+      "researcherName": "Francesco Maurelli"
+    },
+    {
+      "type": "missing-tags",
+      "index": 25,
+      "title": "Attribution of Selfhood Based on Simple Behavioral Cues: Toward a Pars‐Pro‐Toto Account",
+      "researcherName": "Francesco Maurelli"
     },
     {
       "type": "missing-tags",
       "index": 26,
-      "title": "A comprehensive contamination assessment methodology for lunar regolith on spacecraft",
+      "title": "When less is more: Single cues elicit higher ratings of selfhood-attribution than complex cues",
       "researcherName": "Francesco Maurelli"
     },
     {
       "type": "missing-tags",
       "index": 27,
-      "title": "ASP-Driven Visual Commonsense: A General Framework for Reasoning About Embodied Interaction in the Wild",
+      "title": "Towards a VLM-Based Foundation for Generalised Neurosymbolic Visual Commonsense",
       "researcherName": "Jakob Suchan"
     },
     {
       "type": "missing-tags",
-      "index": 28,
-      "title": "Selfhood-attribution in a social context: further evidence for a Pars-Pro-Toto account",
-      "researcherName": "Francesco Maurelli"
-    },
-    {
-      "type": "missing-venue",
-      "index": 29,
-      "title": "Adaptive Curve Adjustment Via Reinforcement Learning for Underwater Image Enhancement",
-      "researcherName": "Francesco Maurelli"
-    },
-    {
-      "type": "missing-venue",
       "index": 30,
-      "title": "Robust Underwater Localization via Sensor Fusion and Transformer-Based Visual Odometry",
+      "title": "A comprehensive contamination assessment methodology for lunar regolith on spacecraft",
       "researcherName": "Francesco Maurelli"
     },
     {
       "type": "missing-tags",
       "index": 31,
+      "title": "ASP-Driven Visual Commonsense: A General Framework for Reasoning About Embodied Interaction in the Wild",
+      "researcherName": "Jakob Suchan"
+    },
+    {
+      "type": "missing-tags",
+      "index": 32,
+      "title": "Selfhood-attribution in a social context: further evidence for a Pars-Pro-Toto account",
+      "researcherName": "Francesco Maurelli"
+    },
+    {
+      "type": "missing-venue",
+      "index": 33,
+      "title": "Adaptive Curve Adjustment Via Reinforcement Learning for Underwater Image Enhancement",
+      "researcherName": "Francesco Maurelli"
+    },
+    {
+      "type": "missing-venue",
+      "index": 34,
+      "title": "Robust Underwater Localization via Sensor Fusion and Transformer-Based Visual Odometry",
+      "researcherName": "Francesco Maurelli"
+    },
+    {
+      "type": "missing-tags",
+      "index": 35,
       "title": "Methodology for the estimation of lunar dust contamination effects on spacecraft",
       "researcherName": "Francesco Maurelli"
     },
     {
       "type": "missing-tags",
-      "index": 34,
+      "index": 38,
       "title": "When less is more: Single selfhood-related cues elicit higher selfhood ratings than multiple cues",
       "researcherName": "Francesco Maurelli"
     },
     {
       "type": "missing-tags",
-      "index": 35,
-      "title": "A Naturalistic Embodied Human Multimodal Interaction Dataset: Systematically Annotated Behavioural Visuo-Auditory Cue and Attention Data",
-      "researcherName": "Jakob Suchan"
-    },
-    {
-      "type": "missing-venue",
-      "index": 35,
+      "index": 39,
       "title": "A Naturalistic Embodied Human Multimodal Interaction Dataset: Systematically Annotated Behavioural Visuo-Auditory Cue and Attention Data",
       "researcherName": "Jakob Suchan"
     },
     {
       "type": "missing-tags",
-      "index": 41,
+      "index": 45,
       "title": "Authentication of Mentha arvensis essential oil using attenuated total reflectance-Fourier transform infrared spectrophotometry coupled with chemometrics",
       "researcherName": "Francesco Maurelli"
     },
     {
       "type": "missing-tags",
-      "index": 43,
+      "index": 47,
       "title": "Empowering the Next Wave of Robotics Innovators: Introducing the New RAS Young Professionals Committee [Young Profess Ionals]",
       "researcherName": "Francesco Maurelli"
     },
     {
       "type": "missing-tags",
-      "index": 44,
+      "index": 48,
       "title": "Attribution of Selfhood Based on Simple Behavioral Cues: Towards a Pars Pro Toto Account",
       "researcherName": "Francesco Maurelli"
     },
     {
       "type": "missing-tags",
-      "index": 46,
-      "title": "Proceedings 39th International Conference on Logic Programming",
-      "researcherName": "Jakob Suchan"
-    },
-    {
-      "type": "missing-tags",
-      "index": 47,
+      "index": 51,
       "title": "How do drivers mitigate the effects of naturalistic visual complexity?",
       "researcherName": "Jakob Suchan"
     },
     {
       "type": "missing-tags",
-      "index": 51,
+      "index": 55,
       "title": "Artificial Visual Intelligence",
       "researcherName": "Jakob Suchan"
     },
     {
       "type": "missing-tags",
-      "index": 53,
+      "index": 57,
       "title": "Human Models for Future Mobility",
       "researcherName": "Jakob Suchan"
     },
     {
       "type": "missing-tags",
-      "index": 58,
+      "index": 62,
       "title": "Challenges in Achieving Explainability for Cooperative Transportation Systems",
       "researcherName": "Jakob Suchan"
     },
     {
       "type": "missing-tags",
-      "index": 59,
+      "index": 63,
       "title": "Radiance values inside lunar caves and lava tubes",
       "researcherName": "Francesco Maurelli"
     },
     {
       "type": "missing-tags",
-      "index": 61,
+      "index": 65,
       "title": "Abschlussbericht SituWare",
       "researcherName": "Jakob Suchan"
     },
     {
       "type": "missing-tags",
-      "index": 63,
+      "index": 67,
       "title": "Evaluation of computer networking methods for interaction with remote robotic systems",
       "researcherName": "Francesco Maurelli"
     },
     {
-      "type": "missing-venue",
-      "index": 69,
-      "title": "Design and Fabrication of a Low-Cost 6 DoF Underwater Vehicle",
-      "researcherName": "Francesco Maurelli"
-    },
-    {
       "type": "missing-tags",
-      "index": 72,
+      "index": 76,
       "title": "Lunar Caves Exploration with the DAEDALUS Spherical Robot",
       "researcherName": "Francesco Maurelli"
     },
     {
       "type": "missing-venue",
-      "index": 75,
+      "index": 79,
       "title": "Blue Duck II: A low-cost AUV design based on a moving mass for shallow-water operations",
       "researcherName": "Francesco Maurelli"
     },
     {
       "type": "missing-venue",
-      "index": 76,
+      "index": 80,
       "title": "Intelligence and Autonomy Extension for Low-cost Freshwater Inspection Vehicles",
       "researcherName": "Francesco Maurelli"
     },
     {
       "type": "missing-tags",
-      "index": 77,
+      "index": 81,
       "title": "Towards a Human-Centred Cognitive Model of Visuospatial Complexity in Everyday Driving",
       "researcherName": "Jakob Suchan"
     },
     {
       "type": "missing-tags",
-      "index": 79,
-      "title": "Driven by Commonsense.",
-      "researcherName": "Jakob Suchan"
-    },
-    {
-      "type": "missing-tags",
-      "index": 81,
+      "index": 85,
       "title": "Deep Semantics for Explainable Visuospatial Intelligence : Perspectives on Integrating Commonsense Spatial Abstractions and Low-Level Neural Features",
       "researcherName": "Jakob Suchan"
     },
     {
       "type": "missing-tags",
-      "index": 82,
+      "index": 86,
       "title": "Semantic Analysis of (Reflectional) Visual Symmetry: A Human-Centred Computational Model for Declarative Explainability",
       "researcherName": "Jakob Suchan"
     },
     {
       "type": "missing-tags",
-      "index": 83,
+      "index": 87,
       "title": "Visual Explanation by High-Level Abduction: On Answer-Set Programming Driven Reasoning About Moving Objects",
       "researcherName": "Jakob Suchan"
     },
     {
       "type": "missing-tags",
-      "index": 84,
+      "index": 88,
       "title": "Answer Set Programming Modulo ‘Space-Time’",
       "researcherName": "Jakob Suchan"
     },
     {
       "type": "missing-tags",
-      "index": 85,
+      "index": 89,
       "title": "Deep Semantic Abstractions of Everyday Human Activities",
       "researcherName": "Jakob Suchan"
     },
     {
       "type": "missing-tags",
-      "index": 86,
+      "index": 90,
       "title": "Deep Semantic Abstractions of Everyday Human Activities: On Commonsense Representations of Human Interactions",
       "researcherName": "Jakob Suchan"
     },
     {
       "type": "missing-tags",
-      "index": 89,
+      "index": 93,
       "title": "Declarative Reasoning about Space and Motion with Video",
       "researcherName": "Jakob Suchan"
     },
     {
       "type": "missing-tags",
-      "index": 90,
+      "index": 94,
       "title": "Declarative Spatial Reasoning for Intelligent Cinematography",
       "researcherName": "Jakob Suchan"
     },
     {
       "type": "missing-tags",
-      "index": 91,
+      "index": 95,
       "title": "Deeply Semantic Inductive Spatio-Temporal Learning",
       "researcherName": "Jakob Suchan"
     },
     {
       "type": "missing-tags",
-      "index": 92,
+      "index": 96,
       "title": "Grounding Dynamic Spatial Relations for Embodied (Robot) Interaction",
       "researcherName": "Jakob Suchan"
     },
     {
       "type": "missing-tags",
-      "index": 93,
+      "index": 97,
       "title": "Robust Natural Language Processing - Combining Reasoning, Cognitive Semantics and Construction Grammar for Spatial Language",
       "researcherName": "Jakob Suchan"
     },
     {
       "type": "missing-tags",
-      "index": 97,
+      "index": 101,
       "title": "Artificial Intelligence for Predictive and Evidence Based Architecture Design",
       "researcherName": "Jakob Suchan"
     },
     {
       "type": "missing-tags",
-      "index": 99,
+      "index": 103,
       "title": "Probabilistic Spatial Reasoning in Constraint Logic Programming",
       "researcherName": "Jakob Suchan"
     },
     {
       "type": "missing-tags",
-      "index": 101,
+      "index": 105,
       "title": "Perceptual Narratives of Space and Motion for Semantic Interpretation of Visual Data",
       "researcherName": "Jakob Suchan"
     }
   ],
   "candidates": [
+    {
+      "researcherId": "francesco-maurelli",
+      "researcherName": "Francesco Maurelli",
+      "title": "Corrigendum to “A Comprehensive Contamination Assessment Methodology for Lunar Regolith on Spacecraft”",
+      "authors": "Daniel Bölke, Armen Jaworski, Bahar Kilitoglu, Joachim Vogt, Francesco Maurelli",
+      "year": "2025",
+      "venue": "Aerospace Science and Technology",
+      "source": "openalex",
+      "sourceUrl": "https://doi.org/10.1016/j.ast.2025.111441",
+      "doiUrl": "https://doi.org/10.1016/j.ast.2025.111441",
+      "publicationDate": "2025-12-11",
+      "researcherIds": [
+        "francesco-maurelli"
+      ],
+      "researcherNames": [
+        "Francesco Maurelli"
+      ],
+      "tags": []
+    },
+    {
+      "researcherId": "jakob-suchan",
+      "researcherName": "Jakob Suchan",
+      "title": "Cognitive Interpretation of Everyday Activities - Toward Perceptual Narrative Based Visuo-Spatial Scene Interpretation",
+      "authors": "Mehul Bhatt, Jakob Suchan, Carl Peter Leslie Schultz",
+      "year": "2013",
+      "venue": "DROPS (Schloss Dagstuhl – Leibniz Center for Informatics)",
+      "source": "openalex",
+      "sourceUrl": "https://drops.dagstuhl.de/entities/document/10.4230/OASIcs.CMN.2013.24",
+      "doiUrl": "https://doi.org/10.4230/oasics.cmn.2013.24",
+      "publicationDate": "2013-01-01",
+      "researcherIds": [
+        "jakob-suchan"
+      ],
+      "researcherNames": [
+        "Jakob Suchan"
+      ],
+      "tags": []
+    },
+    {
+      "researcherId": "jakob-suchan",
+      "researcherName": "Jakob Suchan",
+      "title": "Toward an Activity Theory Based Model of Spatio-Temporal Interactions: Integrating Situational Inference and Dynamic (Sensor) Control",
+      "authors": "Jakob Suchan, Bhatt Mehul",
+      "year": "2012",
+      "venue": "Frontiers in artificial intelligence and applications",
+      "source": "openalex",
+      "sourceUrl": "https://doi.org/10.3233/978-1-61499-096-3-318",
+      "doiUrl": "https://doi.org/10.3233/978-1-61499-096-3-318",
+      "publicationDate": "2012-01-01",
+      "researcherIds": [
+        "jakob-suchan"
+      ],
+      "researcherNames": [
+        "Jakob Suchan"
+      ],
+      "tags": [
+        "perception"
+      ]
+    },
+    {
+      "researcherId": "jakob-suchan",
+      "researcherName": "Jakob Suchan",
+      "title": "RoboCupRescue 2006 - Robot League Team Bremen Rescue Walkers (Germany)",
+      "authors": "Frank Kirchner, Dirk Spenneberg, Udo Frese, Natallia Alkhovik, Jan Ole Berndt, Veit Briken, Leif Christensen, Immo Colonius, Matthias Gernand, Rabea Gransberger, Wilken Haase, J.W. de Heer, Christoph Hertzberg, Marco Horn, Jan Kahlbohm, Nikola Stefanov Kalchev, Christian Limberg, Janosch Machowinski, Claas Meyer-Barlag, Jan Osmers, Marc Sievert, Jakob Suchan, Tobias Weihmann, Dirk Wenig, Norman Wessel, Pierre Willenbrock",
+      "year": "2006",
+      "venue": "",
+      "source": "openalex",
+      "sourceUrl": "http://robotarenas.nist.gov/2006/TDP/(GERMANY)_Bremen_Rescue_Walkers_TDP.pdf",
+      "doiUrl": "",
+      "publicationDate": "2006-01-01",
+      "researcherIds": [
+        "jakob-suchan"
+      ],
+      "researcherNames": [
+        "Jakob Suchan"
+      ],
+      "tags": []
+    },
     {
       "researcherId": "jakob-suchan",
       "researcherName": "Jakob Suchan",
@@ -561,7 +609,7 @@
       "venue": "arXiv (Cornell University)",
       "source": "openalex",
       "sourceUrl": "https://arxiv.org/abs/2608.23572",
-      "doiUrl": "",
+      "doiUrl": "https://doi.org/10.48550/arxiv.2608.23572",
       "publicationDate": "2026-06-26",
       "researcherIds": [
         "jakob-suchan"
@@ -780,7 +828,7 @@
       "title": "Through Human Eye: Can a Robot Possess a Sense of Self?",
       "authors": "Kristina Nikolovska, Jan Pohl, Bernhard Hommel, Arvid Kappas, Francesco Maurelli",
       "year": "2026",
-      "venue": "",
+      "venue": "PsyArXiv (OSF Preprints)",
       "source": "openalex",
       "sourceUrl": "https://doi.org/10.31234/osf.io/ucmrg_v2",
       "doiUrl": "https://doi.org/10.31234/osf.io/ucmrg_v2",
@@ -1120,7 +1168,7 @@
       "title": "A Naturalistic Embodied Human Multimodal Interaction Dataset: Systematically Annotated Behavioural Visuo-Auditory Cue and Attention Data",
       "authors": "Vipul Nair, Mehul Bhatt, Jakob Suchan, Erik Billing, Paul Hemeren",
       "year": "2025",
-      "venue": "",
+      "venue": "PsyArXiv (OSF Preprints)",
       "source": "openalex",
       "sourceUrl": "https://doi.org/10.31234/osf.io/6ctwu_v1",
       "doiUrl": "https://doi.org/10.31234/osf.io/6ctwu_v1",
@@ -1355,7 +1403,9 @@
       "researcherNames": [
         "Jakob Suchan"
       ],
-      "tags": []
+      "tags": [
+        "perception"
+      ]
     },
     {
       "researcherId": "jakob-suchan",
@@ -1822,7 +1872,7 @@
       "title": "Design and Fabrication of a Low-Cost 6 DoF Underwater Vehicle",
       "authors": "Hamza Muzammal, Syed Atif Mehdi, Musharraf Ahmed Hanif, Francesco Maurelli",
       "year": "2021",
-      "venue": "",
+      "venue": "European Conference on Mobile Robots",
       "source": "openalex",
       "sourceUrl": "https://doi.org/10.1109/ecmr50962.2021.9568805",
       "doiUrl": "https://doi.org/10.1109/ecmr50962.2021.9568805",
@@ -2040,7 +2090,9 @@
       "researcherNames": [
         "Jakob Suchan"
       ],
-      "tags": []
+      "tags": [
+        "autonomy"
+      ]
     },
     {
       "researcherId": "jakob-suchan",

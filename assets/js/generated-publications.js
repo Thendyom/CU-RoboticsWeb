@@ -1,5 +1,5 @@
 window.RIS_GENERATED_PUBLICATIONS = {
-  "generatedAt": "2026-11-01T13:33:32.141Z",
+  "generatedAt": "2026-12-02T02:53:56.937Z",
   "status": "ok",
   "provider": "openalex",
   "authors": [
@@ -8,22 +8,100 @@ window.RIS_GENERATED_PUBLICATIONS = {
       "name": "Francesco Maurelli",
       "status": "ok",
       "openAlexAuthorId": "https://openalex.org/A5023480949",
-      "paperCount": 99
+      "paperCount": 96
     },
     {
       "id": "jakob-suchan",
       "name": "Jakob Suchan",
       "status": "ok",
       "openAlexAuthorId": "https://openalex.org/A5069718093",
-      "paperCount": 53
+      "paperCount": 50
     }
   ],
-  "previousCandidateCount": 97,
-  "preservedPublicationCount": 97,
-  "newPublicationCount": 5,
-  "knownPublicationCount": 89,
-  "warningCount": 58,
+  "previousCandidateCount": 102,
+  "preservedPublicationCount": 102,
+  "newPublicationCount": 4,
+  "knownPublicationCount": 94,
+  "warningCount": 57,
   "publications": [
+    {
+      "researcherId": "francesco-maurelli",
+      "researcherName": "Francesco Maurelli",
+      "title": "Corrigendum to “A Comprehensive Contamination Assessment Methodology for Lunar Regolith on Spacecraft”",
+      "authors": "Daniel Bölke, Armen Jaworski, Bahar Kilitoglu, Joachim Vogt, Francesco Maurelli",
+      "year": "2025",
+      "venue": "Aerospace Science and Technology",
+      "source": "openalex",
+      "sourceUrl": "https://doi.org/10.1016/j.ast.2025.111441",
+      "doiUrl": "https://doi.org/10.1016/j.ast.2025.111441",
+      "publicationDate": "2025-12-11",
+      "researcherIds": [
+        "francesco-maurelli"
+      ],
+      "researcherNames": [
+        "Francesco Maurelli"
+      ],
+      "tags": []
+    },
+    {
+      "researcherId": "jakob-suchan",
+      "researcherName": "Jakob Suchan",
+      "title": "Cognitive Interpretation of Everyday Activities - Toward Perceptual Narrative Based Visuo-Spatial Scene Interpretation",
+      "authors": "Mehul Bhatt, Jakob Suchan, Carl Peter Leslie Schultz",
+      "year": "2013",
+      "venue": "DROPS (Schloss Dagstuhl – Leibniz Center for Informatics)",
+      "source": "openalex",
+      "sourceUrl": "https://drops.dagstuhl.de/entities/document/10.4230/OASIcs.CMN.2013.24",
+      "doiUrl": "https://doi.org/10.4230/oasics.cmn.2013.24",
+      "publicationDate": "2013-01-01",
+      "researcherIds": [
+        "jakob-suchan"
+      ],
+      "researcherNames": [
+        "Jakob Suchan"
+      ],
+      "tags": []
+    },
+    {
+      "researcherId": "jakob-suchan",
+      "researcherName": "Jakob Suchan",
+      "title": "Toward an Activity Theory Based Model of Spatio-Temporal Interactions: Integrating Situational Inference and Dynamic (Sensor) Control",
+      "authors": "Jakob Suchan, Bhatt Mehul",
+      "year": "2012",
+      "venue": "Frontiers in artificial intelligence and applications",
+      "source": "openalex",
+      "sourceUrl": "https://doi.org/10.3233/978-1-61499-096-3-318",
+      "doiUrl": "https://doi.org/10.3233/978-1-61499-096-3-318",
+      "publicationDate": "2012-01-01",
+      "researcherIds": [
+        "jakob-suchan"
+      ],
+      "researcherNames": [
+        "Jakob Suchan"
+      ],
+      "tags": [
+        "perception"
+      ]
+    },
+    {
+      "researcherId": "jakob-suchan",
+      "researcherName": "Jakob Suchan",
+      "title": "RoboCupRescue 2006 - Robot League Team Bremen Rescue Walkers (Germany)",
+      "authors": "Frank Kirchner, Dirk Spenneberg, Udo Frese, Natallia Alkhovik, Jan Ole Berndt, Veit Briken, Leif Christensen, Immo Colonius, Matthias Gernand, Rabea Gransberger, Wilken Haase, J.W. de Heer, Christoph Hertzberg, Marco Horn, Jan Kahlbohm, Nikola Stefanov Kalchev, Christian Limberg, Janosch Machowinski, Claas Meyer-Barlag, Jan Osmers, Marc Sievert, Jakob Suchan, Tobias Weihmann, Dirk Wenig, Norman Wessel, Pierre Willenbrock",
+      "year": "2006",
+      "venue": "",
+      "source": "openalex",
+      "sourceUrl": "http://robotarenas.nist.gov/2006/TDP/(GERMANY)_Bremen_Rescue_Walkers_TDP.pdf",
+      "doiUrl": "",
+      "publicationDate": "2006-01-01",
+      "researcherIds": [
+        "jakob-suchan"
+      ],
+      "researcherNames": [
+        "Jakob Suchan"
+      ],
+      "tags": []
+    },
     {
       "researcherId": "jakob-suchan",
       "researcherName": "Jakob Suchan",
@@ -166,7 +244,7 @@ window.RIS_GENERATED_PUBLICATIONS = {
       "venue": "arXiv (Cornell University)",
       "source": "openalex",
       "sourceUrl": "https://arxiv.org/abs/2608.23572",
-      "doiUrl": "",
+      "doiUrl": "https://doi.org/10.48550/arxiv.2608.23572",
       "publicationDate": "2026-06-26",
       "researcherIds": [
         "jakob-suchan"
@@ -385,7 +463,7 @@ window.RIS_GENERATED_PUBLICATIONS = {
       "title": "Through Human Eye: Can a Robot Possess a Sense of Self?",
       "authors": "Kristina Nikolovska, Jan Pohl, Bernhard Hommel, Arvid Kappas, Francesco Maurelli",
       "year": "2026",
-      "venue": "",
+      "venue": "PsyArXiv (OSF Preprints)",
       "source": "openalex",
       "sourceUrl": "https://doi.org/10.31234/osf.io/ucmrg_v2",
       "doiUrl": "https://doi.org/10.31234/osf.io/ucmrg_v2",
@@ -725,7 +803,7 @@ window.RIS_GENERATED_PUBLICATIONS = {
       "title": "A Naturalistic Embodied Human Multimodal Interaction Dataset: Systematically Annotated Behavioural Visuo-Auditory Cue and Attention Data",
       "authors": "Vipul Nair, Mehul Bhatt, Jakob Suchan, Erik Billing, Paul Hemeren",
       "year": "2025",
-      "venue": "",
+      "venue": "PsyArXiv (OSF Preprints)",
       "source": "openalex",
       "sourceUrl": "https://doi.org/10.31234/osf.io/6ctwu_v1",
       "doiUrl": "https://doi.org/10.31234/osf.io/6ctwu_v1",
@@ -960,7 +1038,9 @@ window.RIS_GENERATED_PUBLICATIONS = {
       "researcherNames": [
         "Jakob Suchan"
       ],
-      "tags": []
+      "tags": [
+        "perception"
+      ]
     },
     {
       "researcherId": "jakob-suchan",
@@ -1427,7 +1507,7 @@ window.RIS_GENERATED_PUBLICATIONS = {
       "title": "Design and Fabrication of a Low-Cost 6 DoF Underwater Vehicle",
       "authors": "Hamza Muzammal, Syed Atif Mehdi, Musharraf Ahmed Hanif, Francesco Maurelli",
       "year": "2021",
-      "venue": "",
+      "venue": "European Conference on Mobile Robots",
       "source": "openalex",
       "sourceUrl": "https://doi.org/10.1109/ecmr50962.2021.9568805",
       "doiUrl": "https://doi.org/10.1109/ecmr50962.2021.9568805",
@@ -1645,7 +1725,9 @@ window.RIS_GENERATED_PUBLICATIONS = {
       "researcherNames": [
         "Jakob Suchan"
       ],
-      "tags": []
+      "tags": [
+        "autonomy"
+      ]
     },
     {
       "researcherId": "jakob-suchan",
